@@ -7,6 +7,8 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | # | Date | Who | What | Neki | Status | Link |
 |---|---|---|---|---|---|---|
 | 1 | 2026-10-11 | Kamal Khatwani | Building Talkie to date, at rebuild cost on rate card v2 (breakdown below) | 75,500 | provisional | |
+| 2 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #8: Let a voice link remember earlier calls and end before it drops | 27 | provisional | https://github.com/topc-social/talkie-tasks/issues/8 |
+| 3 | 2026-11-29 | Kamal Khatwani (via Claude) | Work (99%) on #8: Let a voice link remember earlier calls and end before it drops | 2,673 | provisional | https://github.com/kamal0808/talkie/pull/3 |
 
 ## Row 1 breakdown (rebuild cost, rate card v2, 2026-10-11)
 
